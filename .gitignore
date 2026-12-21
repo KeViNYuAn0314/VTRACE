@@ -1,0 +1,88 @@
+# data and results
+/data/
+/bundles/
+/runs/
+/manifests/
+/scores/
+*.jsonl
+*.npy
+*.npz
+*.png
+*.jpg
+*.jpeg
+*.xlsx
+*.csv
+
+# model weights and caches
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+.cache/
+huggingface/
+hf_cache/
+torch_compile_cache/
+.triton/
+.vllm/
+
+# credentials and local configuration
+.env
+.env.*
+*.token
+*.key
+*.pem
+*.secret
+.netrc
+.huggingface/
+credentials*
+secrets*
+wandb/
+.wandb/
+
+# cluster and shell residue
+*.sbatch
+*.slurm
+slurm-*.out
+*.out
+*.err
+*.log
+logs/
+out_files/
+nohup.out
+scratch/
+tmp/
+*.tmp
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+env/
+.python-version
+.ipynb_checkpoints/
+*.ipynb
+
+# editors and OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# archives
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+
+# example outputs; keep the README and example images
+/examples/outputs/
+quickstart.png
+vtrace.png
+!/assets/*.png
+!/examples/images/*.png

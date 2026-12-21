@@ -1,0 +1,22 @@
+[
+  {
+    "image": "images/mmstar_453.png",
+    "prompt": "How many plants are in the image?\nOptions: A: 1, B: 2, C: 3, D: 4\n\nLook at the image carefully and reason step by step, then end with a line 'Final answer: <answer>'.",
+    "source": "mmstar"
+  },
+  {
+    "image": "images/mmstar_386.png",
+    "prompt": "Which direction is the sun shining from?\nOptions: A: Right, B: Left, C: Up, D: Down\n\nLook at the image carefully and reason step by step, then end with a line 'Final answer: <answer>'.",
+    "source": "mmstar"
+  },
+  {
+    "image": "images/visualpuzzles_01090.png",
+    "prompt": "How many numbers are outside the square?\nOptions:\nA: 1\nB: 2\nC: 3\nD: 4\nAnswer with the option's letter.\n\nLook at the image carefully and reason step by step, then end with a line 'Final answer: <answer>'.",
+    "source": "visualpuzzles"
+  },
+  {
+    "image": "images/mathverse_1628.png",
+    "prompt": "Please first conduct reasoning, and then answer the question and provide the correct option letter, e.g., A, B, C, D, at the end.\nQuestion: Find the area of the figure. Round to the nearest tenth if necessary.\nChoices:\nA:35.7\nB:49\nC:71.4\nD:104.0\n\nLook at the image carefully and reason step by step, then end with a line 'Final answer: <answer>'.",
+    "source": "mathverse"
+  }
+]
